@@ -2,9 +2,10 @@ import time
 import requests
 from bs4 import BeautifulSoup
 from telegram import Bot
+import os
 
-BOT_TOKEN = "8817915291:"
-CHAT_ID = "153800544"
+BOT_TOKEN = os.getenv("8817915291")
+CHAT_ID = os.getenv("153800544")
 
 URL = "https://www.bseindia.com/corporates/ann.html"
 
